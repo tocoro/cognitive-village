@@ -14,6 +14,7 @@
 
 /* Research figures and references */
 h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{color:var(--accent);text-underline-offset:.15em}.ref{font-size:.78em;white-space:nowrap;margin-left:.15em;vertical-align:super;text-decoration:none}.ref:hover{text-decoration:underline}.research-figure{padding:clamp(12px,4vw,28px)}.figure-heading{text-align:center;margin-bottom:8px}.figure-heading b,.figure-heading small{display:block}.figure-heading small{font-size:.8rem;color:var(--muted)}.network-panel{background:#eef3f4;border:1px solid #cbd9dd;border-radius:10px;padding:8px}.network-svg,.ego-svg,.history-svg,.layer-svg{display:block;width:100%;height:auto}.ego-svg{max-width:340px;margin:auto}.research-figure .arrow{text-align:center;margin:14px 0}.chart-legend{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:.83rem;color:var(--muted);margin:0 0 12px}.chart-legend span{display:flex;align-items:center;gap:7px}.line-key{width:23px;height:3px;display:inline-block;border-radius:3px}.line-key.info{background:#366d80}.line-key.cog{background:#245c50}.layer-layout{display:grid;grid-template-columns:minmax(150px,1fr) minmax(140px,1fr);align-items:center;gap:20px}.layer-svg{max-width:280px;margin:auto}.layer-key{margin:0;font-size:.87rem}.layer-key div{padding:7px 0;border-bottom:1px solid var(--line)}.layer-key dt{color:var(--accent);font-weight:700}.layer-key dd{margin:0;color:var(--muted)}.evidence-list{display:grid;gap:12px;margin:18px 0}.evidence-list>div{background:var(--paper);border:1px solid var(--line);padding:16px 18px;border-radius:8px}.evidence-list p{margin:5px 0 0}.boundary{background:#e6eee5;border-left:4px solid var(--accent);padding:18px 20px;margin:22px 0}.boundary p{margin:8px 0 0}.references{font-size:.88rem}.references li{padding:0 0 12px;margin-left:.2rem;scroll-margin-top:20px}.references li:target{background:#e6eee5}.references ol{padding-left:1.5em}.comparison th[scope=row]{background:transparent;width:31%}@media(max-width:480px){.layer-layout{grid-template-columns:1fr;gap:8px}.layer-svg{max-width:220px}.layer-key{display:grid;grid-template-columns:1fr 1fr;column-gap:12px}.history-svg{min-height:155px}.comparison th[scope=row]{width:34%}}
+.note-ref{color:var(--muted);font-size:.7em;margin-left:.35em}#notes li:target{background:#e6eee5}
 </style>
 </head>
 <body>
@@ -35,7 +36,7 @@ h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{c
 <div class="arrow">注意による選択・記憶・関係の維持</div>
 <div class="figure-heading"><b>維持・更新される認知世界</b><small>選択された比較的少数の人物像</small></div>
 <div class="village"><svg class="ego-svg" viewBox="0 0 360 175" role="img" aria-labelledby="ego-title"><title id="ego-title">自己を中心に友人、著名人、政治家、敵キャラなどが位置する認知世界</title><g stroke="#9bb6a5" stroke-width="1.5"><path d="M180 89 L67 36 M180 89 L180 27 M180 89 L293 36 M180 89 L67 140 M180 89 L293 140"/></g><g fill="#fff" stroke="#729b88"><circle cx="67" cy="36" r="24"/><circle cx="180" cy="27" r="24"/><circle cx="293" cy="36" r="24"/><circle cx="67" cy="140" r="24"/><circle cx="293" cy="140" r="24" stroke="#bc7770"/></g><g font-size="12" text-anchor="middle" fill="#245c50"><text x="67" y="40">友人</text><text x="180" y="31">家族</text><text x="293" y="40">著名人</text><text x="67" y="144">政治家</text><text x="293" y="144" fill="#a9433a">敵キャラ</text></g><circle cx="180" cy="89" r="23" fill="#245c50"/><text x="180" y="94" text-anchor="middle" font-size="14" fill="#fff">自分</text></svg></div>
-<figcaption>図1　アクセス可能なネットワークと、内的な認知世界の対比。ノードやリンクは例示であり、個数・面積は実測値を表さない。上図のハブ構造はスケールフリー性の証明ではない。</figcaption></figure>
+<figcaption>図1　アクセス可能なネットワークと、内的な認知世界の対比。<a class="ref note-ref" id="note-back-1" href="#note-1" aria-label="注1">注1</a></figcaption></figure>
 </section>
 <section id="network-science">
 <h2>情報ネットワークと認知世界は何が違うのか</h2>
@@ -45,7 +46,7 @@ h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{c
 <tr><th scope="row">スモールワールド性</th><td>局所的なつながりが密でありながら、遠くのノードにも少ない経由点で到達できる特性。典型的には高いクラスタリングと短い平均最短経路長で特徴づけられる。<a class="ref" href="#ref-ws">[2]</a></td></tr>
 <tr><th scope="row">認知容量の制約</th><td>個人が社会関係や人物像を継続的に維持・更新するための時間、記憶、注意などの資源が有限であること。ネットワーク全体の数学的特性とは別の問題である。</td></tr>
 </tbody></table>
-<p>また、実世界のネットワークが厳密なスケールフリー構造を示すとは限らない。約1,000のネットワークを検討した研究では、強いスケールフリー性は稀であると報告されている。<a class="ref" href="#ref-bc">[3]</a> 本稿での対比は、<strong>ハブや短い経路を介して広がる情報ネットワークと、有限の資源で構成される個人の認知世界</strong>である。</p>
+<p>本稿での対比は、<strong>ハブや短い経路を介して広がる情報ネットワークと、有限の資源で構成される個人の認知世界</strong>である。<a class="ref note-ref" id="note-back-2" href="#note-2" aria-label="注2">注2</a></p>
 <h3>歴史的な規模の乖離という仮説</h3>
 <p>通信・記録・移動の技術によって、アクセス可能な人や情報は大幅に広がる。一方、個人の認知世界を維持するための資源が同じ割合で拡張するとは限らない。そこで、二つの世界の規模が乖離していくという仮説を考える。</p>
 <figure class="research-figure">
@@ -58,7 +59,7 @@ h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{c
 <path d="M490 55 V190 M485 61 L490 55 L495 61 M485 184 L490 190 L495 184" stroke="#5a6865" stroke-width="1.6" fill="none"/>
 <text x="478" y="126" font-size="16" text-anchor="end" fill="#5a6865">規模の乖離</text>
 <g font-size="15" fill="#5a6865" text-anchor="middle"><text x="73" y="246">村落</text><text x="177" y="246">都市</text><text x="287" y="246">マスメディア</text><text x="407" y="246">ネット</text><text x="513" y="246">SNS</text><text x="298" y="277">情報通信環境の変化（模式的な順序）</text><text transform="translate(19 128) rotate(-90)">世界の規模（概念）</text></g></svg>
-<figcaption>図2　歴史的な乖離の仮説。曲線は変化の方向を示すもので、実測データや定量的な歴史推移ではない。村落期の両者の規模が等しかったことや、認知容量が歴史的に不変であることを示すものでもない。</figcaption></figure>
+<figcaption>図2　歴史的な乖離の仮説。<a class="ref note-ref" id="note-back-3" href="#note-3" aria-label="注3">注3</a></figcaption></figure>
 </section>
 <section id="cognitive-science">
 <h2>認知科学・社会ネットワーク研究による裏付け</h2>
@@ -68,19 +69,19 @@ h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{c
 <svg viewBox="0 0 240 240" class="layer-svg" role="img" aria-labelledby="layer-title"><title id="layer-title">自己を中心とするダンバーの累積的社会関係階層、約5人、15人、50人、150人</title><circle cx="120" cy="120" r="112" fill="#dce8e2" stroke="#7b9e8e"/><circle cx="120" cy="120" r="65" fill="#b6d3c3" stroke="#649782"/><circle cx="120" cy="120" r="36" fill="#79ae99" stroke="#448575"/><circle cx="120" cy="120" r="21" fill="#327c68" stroke="#245c50"/><circle cx="120" cy="120" r="8" fill="#163f37"/><g font-size="13" font-weight="bold" text-anchor="middle"><text x="120" y="34" fill="#245c50">150</text><text x="120" y="74" fill="#245c50">50</text><text x="120" y="97" fill="#163f37">15</text><text x="120" y="137" fill="#fff">5</text></g></svg>
 <dl class="layer-key"><div><dt>約5人</dt><dd>最も親密な支援関係</dd></div><div><dt>約15人</dt><dd>親しい関係を含む層</dd></div><div><dt>約50人</dt><dd>比較的親しい交流関係</dd></div><div><dt>約150人</dt><dd>安定的な社会関係を含む層</dd></div></dl></div>
 <figcaption>図3　ダンバーの階層モデル。値は内側の層を含む累積人数の近似で、自己は含まない。円の面積は人数におおむね比例。出典：Dunbar et al.（2015）。<a class="ref" href="#ref-layers">[5]</a></figcaption></figure>
-<p>ただし、150人はすべての人に共通する固定的な認知限界ではない。霊長類の脳サイズから人間の集団規模を外挿する方法については、推定値の不確実性が大きいとの批判もある。<a class="ref" href="#ref-critique">[6]</a> 以下の実証研究も、それぞれ異なる定義の交流関係を測っている点に注意したい。</p>
+<p>150人は社会関係の規模の目安である。<a class="ref note-ref" id="note-back-4" href="#note-4" aria-label="注4">注4</a></p>
 <h3>SNSでも社会関係の制約は観察される</h3>
 <div class="evidence-list">
 <div><b>Twitterの会話データ（2011）</b><p>約170万人・6か月の会話データを分析したGonçalvesらは、安定的な交流の規模がおよそ100〜200人の範囲で頭打ちになる傾向を報告した。<a class="ref" href="#ref-twitter">[7]</a></p></div>
 <div><b>Facebookの調査（2016）</b><p>Dunbarによる英国の2つの調査では、オンラインの友人ネットワークの規模と内側の階層が、対面のネットワークで報告される規模に近いことが示された。<a class="ref" href="#ref-dunbar">[4]</a></p></div>
 <div><b>オンラインの階層構造（2015）</b><p>FacebookとTwitterの双方向投稿から18万5千以上の個人ネットワークを分析したDunbarらは、接触頻度に基づく階層構造が対面関係で観察される構造と類似すると報告した。<a class="ref" href="#ref-layers">[5]</a></p></div>
 </div>
-<p>これらは、通信の利便性が高まっても相互的な社会関係の維持に制約が残ることを示唆する。ただし、フォロワー数や知っている人物の総数、頭の中の人物像の数を直接測った研究ではない。</p>
+<p>これらは、通信の利便性が高まっても相互的な社会関係の維持に制約が残ることを示唆する。<a class="ref note-ref" id="note-back-5" href="#note-5" aria-label="注5">注5</a></p>
 <h3>メンタライジングと記憶</h3>
 <p>他者の意図・信念・感情を推測する能力はメンタライジングと呼ばれる。StillerとDunbar（2007）は、最も内側の親密な関係の規模と社会認知課題の成績、より広い親しい関係の規模と記憶課題の成績との関連を報告した。<a class="ref" href="#ref-mental">[8]</a> 人物を単に知っていることと、人物について継続的に推測し、関係を維持することは異なる認知活動だと考えられる。</p>
 <h3>パラソーシャルな関係</h3>
-<p>HortonとWohl（1956）は、メディアに登場する人物に対して、視聴者が親しみや擬似的な対人関係を感じる現象を論じた。<a class="ref" href="#ref-para">[9]</a> SNS上の著名人などに対しても、相互的な交流がなくても持続的な人物像が形成され得るという本稿の着想とつながる。ただし、その規模や維持コストがダンバーの社会関係モデルと同じであることは確認されていない。</p>
-<aside class="boundary"><b>研究の知見と本稿の仮説を区別する</b><p><strong>研究が支持すること：</strong>相互的な社会関係について、時間・認知資源の制約という説明と整合する観察結果があり、オンラインでも階層構造や規模の制約が観察される。</p><p><strong>本稿が提案すること：</strong>相互的な関係と一方向的な人物像が有限の認知資源をめぐって競合し、SNSの推薦や感情的関与が認知世界の住人を選ぶ仕組みになり得る。これは直接検証されていない仮説である。</p></aside>
+<p>HortonとWohl（1956）は、メディアに登場する人物に対して、視聴者が親しみや擬似的な対人関係を感じる現象を論じた。<a class="ref" href="#ref-para">[9]</a> SNS上の著名人などに対しても、相互的な交流がなくても持続的な人物像が形成され得るという本稿の着想とつながる。<a class="ref note-ref" id="note-back-6" href="#note-6" aria-label="注6">注6</a></p>
+<p>以上の研究を踏まえ、本稿では、相互的な関係と一方向的な人物像が有限の認知資源をめぐって競合するという仮説を提案する。SNSの推薦や感情的関与は、その住人を選ぶ仕組みとして捉えられる。</p>
 </section>
 <section>
 <h2>村の住人を決める注意経済</h2>
@@ -110,6 +111,12 @@ h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{c
 <p>時間を獲得するだけなら、その人物の情報を見ている間に影響が限られることもある。しかし、認知世界に定着すれば、情報を見ていないときにもその人物が意識に上るようになる。</p>
 <p>注意経済の巨大化とは、自分の内的な世界の人口構成が、外部の経済的・政治的な力によって左右される度合いが高まっていくことなのかもしれない。</p>
 </section>
+<section id="notes" class="references"><h2>注釈</h2><ol><li id="note-1">図1のノード・リンク・面積は模式的な例示であり、実測値やスケールフリー性の検証結果ではない。 <a href="#note-back-1" aria-label="本文へ戻る">↩</a></li>
+<li id="note-2">約1,000の実世界のネットワークを検討した研究では、強いスケールフリー性は稀と報告されている。<a href="#ref-bc">[3]</a> <a href="#note-back-2" aria-label="本文へ戻る">↩</a></li>
+<li id="note-3">図2は変化の方向を表す概念図であり、定量的な歴史推移ではない。村落期の両者の規模の一致や認知容量の歴史的不変性を仮定する必要はない。 <a href="#note-back-3" aria-label="本文へ戻る">↩</a></li>
+<li id="note-4">150人は普遍的な固定上限ではない。霊長類の脳サイズからの外挿には推定の不確実性が大きいとの批判がある。<a href="#ref-critique">[6]</a> 各研究で交流関係の定義も異なる。 <a href="#note-back-4" aria-label="本文へ戻る">↩</a></li>
+<li id="note-5">SNSの交流研究はフォロワー数、既知の人物の総数、内的な人物像の数を直接測定したものではない。 <a href="#note-back-5" aria-label="本文へ戻る">↩</a></li>
+<li id="note-6">パラソーシャル関係の規模や維持コストがダンバーの社会関係モデルと同じかは未確認である。 <a href="#note-back-6" aria-label="本文へ戻る">↩</a></li></ol></section>
 <section id="references" class="references"><h2>参考文献</h2><ol>
 <li id="ref-ba">Barabási, A.-L. &amp; Albert, R. (1999). <a href="https://pubmed.ncbi.nlm.nih.gov/10521342/">Emergence of scaling in random networks.</a> <i>Science</i>.</li>
 <li id="ref-ws">Watts, D. J. &amp; Strogatz, S. H. (1998). <a href="https://www.nature.com/articles/30918">Collective dynamics of ‘small-world’ networks.</a> <i>Nature</i>.</li>
@@ -123,7 +130,7 @@ h3{font-size:1.12rem;line-height:1.55;margin:26px 0 12px;color:var(--accent)}a{c
 <li id="ref-original">Dunbar, R. I. M. (1992). <a href="https://doi.org/10.1016/0047-2484(92)90081-J">Neocortex size as a constraint on group size in primates.</a> <i>Journal of Human Evolution</i>.</li>
 </ol></section>
 </article>
-<footer>本稿はSNSと認知世界についての対話をもとに整理した、概念的な仮説・考察です。図は概念図であり、実測データを示すものではありません。引用した実証研究の結果と本稿の独自仮説を区別しています。</footer>
+<footer>SNSと認知世界についての対話をもとに整理した考察。</footer>
 </main>
 </body>
 </html>
